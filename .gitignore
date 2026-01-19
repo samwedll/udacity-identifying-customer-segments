@@ -1,0 +1,14 @@
+# DATA FILES - MUST NOT BE COMMITTED
+*.csv
+Udacity_AZDIAS_Subset.csv
+Udacity_CUSTOMERS_Subset.csv
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# OS
+.DS_Store
